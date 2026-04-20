@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>LEME DRIVE | Elite Zona Sul</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #f8fafc; -webkit-tap-highlight-color: transparent; }
+        .bg-navy-premium { background: linear-gradient(135deg, #003580 0%, #001533 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.07); border-radius: 20px; }
+        .img-mini { height: 100px; width: 100%; object-fit: cover; border-radius: 12px; }
+        .scroll-hide::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-[#020617]">
+
+    <header class="bg-navy-premium pt-12 pb-16 px-8 rounded-b-[50px] shadow-2xl border-b border-white/10 text-center">
+        <div class="inline-block bg-yellow-400 text-black px-3 py-0.5 rounded-full text-[9px] font-black uppercase tracking-[2px] mb-4">Premium Service</div>
+        <h1 class="text-4xl font-black tracking-tighter italic mb-1">LEME DRIVE</h1>
+        <p class="text-[11px] font-bold uppercase tracking-[5px] text-white/50 italic">10 minutos da praia</p>
+    </header>
+
+    <main class="p-6 space-y-10 -mt-8">
+
+        <div class="glass-card p-2 flex items-center shadow-2xl">
+            <i class="fas fa-search ml-4 text-white/20"></i>
+            <input type="text" placeholder="Buscar destino ou hotel..." class="bg-transparent border-none w-full p-4 text-sm font-bold focus:ring-0 placeholder:text-white/20">
+        </div>
+
+        <section class="bg-yellow-400 p-5 rounded-[25px] flex justify-between items-center shadow-lg">
+            <div class="flex items-center gap-3 text-black">
+                <i class="fas fa-bolt text-xl"></i>
+                <h3 class="text-xs font-black uppercase tracking-tight">Moto-Drive Imediato</h3>
+            </div>
+            <span class="text-2xl font-black text-black tracking-tighter">R$ 100</span>
+        </section>
+
+        <section class="space-y-5">
+            <h3 class="text-[10px] font-black text-white/40 uppercase tracking-[4px] px-1 italic">Zona Sul em Alta</h3>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1578683010236-d716f97596d8?auto=format&fit=crop&w=400&q=80" class="img-mini">
+                    <p class="mt-2 text-[9px] font-black uppercase truncate">Santa Teresa</p>
+                    <p class="text-xs font-black text-yellow-400">R$ 140</p>
+                </div>
+                <div class="glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=400&q=80" class="img-mini">
+                    <p class="mt-2 text-[9px] font-black uppercase truncate">Emiliano Rio</p>
+                    <p class="text-xs font-black text-yellow-400">R$ 160</p>
+                </div>
+                <div class="glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=400&q=80" class="img-mini">
+                    <p class="mt-2 text-[9px] font-black uppercase truncate">Yoo2 Rio</p>
+                    <p class="text-xs font-black text-yellow-400">R$ 115</p>
+                </div>
+                <div class="glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=400&q=80" class="img-mini">
+                    <p class="mt-2 text-[9px] font-black uppercase truncate">LSH Barra</p>
+                    <p class="text-xs font-black text-yellow-400">R$ 145</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card overflow-hidden border border-yellow-400/20">
+            <img src="https://images.unsplash.com/photo-1590429448256-c3c6f108849b?auto=format&fit=crop&w=800&q=80" class="w-full h-48 object-cover">
+            <div class="p-5 flex justify-between items-center">
+                <h4 class="text-lg font-black italic">Copacabana Palace</h4>
+                <span class="text-xl font-black text-yellow-400">R$ 120</span>
+            </div>
+        </section>
+
+        <section class="space-y-4">
+            <h3 class="text-[10px] font-black text-white/40 uppercase tracking-[4px] px-1 italic">Sugestões Rio</h3>
+            <div class="flex gap-3 overflow-x-auto scroll-hide">
+                <div class="min-w-[120px] glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=200&q=80" class="w-full h-20 object-cover rounded-lg">
+                    <p class="text-[7px] font-black uppercase mt-2 text-center">Arpoador</p>
+                </div>
+                <div class="min-w-[120px] glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=200&q=80" class="w-full h-20 object-cover rounded-lg">
+                    <p class="text-[7px] font-black uppercase mt-2 text-center">Lapa Night</p>
+                </div>
+                <div class="min-w-[120px] glass-card p-2">
+                    <img src="https://images.unsplash.com/photo-1473951574080-01fe45ec8643?auto=format&fit=crop&w=200&q=80" class="w-full h-20 object-cover rounded-lg">
+                    <p class="text-[7px] font-black uppercase mt-2 text-center">Dona Marta</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-red-950/20 border-2 border-red-500/40 rounded-[30px] p-6 text-center">
+            <h4 class="text-[10px] font-black uppercase tracking-[3px] text-red-500 mb-2">Hostel Comunidade</h4>
+            <p class="text-3xl font-black text-white mb-4">R$ 180</p>
+            <a href="https://wa.me/5521977249770?text=Protocolo%20Hostel" class="block bg-red-600 text-white py-4 rounded-xl font-black text-[10px] uppercase tracking-widest">Solicitar Acesso</a>
+        </section>
+
+        <div class="pt-10 pb-16 space-y-6 text-center">
+            
+            <a href="https://link.mercadopago.com.br/lemedrive" class="flex items-center justify-center bg-white text-black w-full h-16 rounded-[20px] font-black text-sm uppercase tracking-[2px] shadow-xl active:scale-95 transition-all">
+                PAGAR E CONFIRMAR
+            </a>
+
+            <div class="py-6 border-t border-white/5">
+                <p class="text-[9px] font-bold text-white/30 uppercase tracking-[4px] mb-4">Número Oficial da Empresa</p>
+                <a href="https://wa.me/5521977249770" class="flex flex-col items-center group">
+                    <div class="bg-green-500 w-12 h-12 rounded-full flex items-center justify-center shadow-lg mb-2">
+                        <i class="fab fa-whatsapp text-2xl text-white"></i>
+                    </div>
+                    <span class="text-2xl font-black tracking-tighter text-white">(21) 97724-9770</span>
+                    <span class="text-[8px] font-bold text-green-400 uppercase tracking-widest mt-1">Disponível 24h</span>
+                </a>
+            </div>
+
+            <p class="text-[7px] font-bold text-white/10 uppercase tracking-[5px]">Admin @imperio1 • PIN 250329</p>
+        </div>
+
+    </main>
+</body>
+</html>
